@@ -147,12 +147,9 @@ The operational alert logic requires at least two critical intraday risk familie
 
 A single critical intraday family, without an independent Consensus alert or an already active episode, is classified as intraday attention rather than a full operational alert.
 
-### 6. BOX 13 — Integrated Monitoring and Alert Logic
+### 6. QNX Implementation
 
-BOX 13 integrates the scientific results of BOXES 1–12 into a single monitoring process.
-
-The preceding BOXes are treated as a frozen, read-only analytical reference. BOX 13 does not modify their original data or recalibrate their historical results.
-
+A C++ implementation designed to run on QNX integrates the statistic results of Notebook BOXES 1–12 into a single monitoring process.
 It combines two complementary monitoring tracks.
 
 **Track 1 — Pre-Alert**
@@ -176,12 +173,6 @@ The Consensus can independently activate the operational alert. The Intraday Ris
 
 The Opening Gap and correlated asset analysis provide additional information for assessing the consistency and potential propagation of the detected risk conditions.
 
-### 7. QNX Implementation
-
-The scientific and statistical framework developed in Python is rebuilt into a C++ implementation designed to run on QNX.
-
-The QNX implementation is organized around the following functional components:
-
 | Component | Responsibility |
 |---|---|
 | `main.cpp` | Application entry point and execution orchestration. |
@@ -204,7 +195,7 @@ The project also includes:
 - QNX execution output package.
   
 
-### 8. Repository Contents
+### 7. Repository Contents
 
 The GitHub repository preserves the complete research and implementation material required to inspect the project.
 
@@ -219,7 +210,7 @@ The GitHub repository preserves the complete research and implementation materia
 
 The notebook and individual BOX outputs document the scientific and mathematical development of the system. The C++ source code and QNX execution package document the implementation and operational simulation.
 
-### 9. Reproducibility
+### 8. Reproducibility
 
 The project separates the historical research dataset from the operational QNX execution.
 
